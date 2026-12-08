@@ -1,0 +1,101 @@
+
+.dashboard-page {
+  min-height: 100vh;
+
+  padding: 30px;
+  box-sizing: border-box;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+  
+  .dashboard-header h1 {
+    margin-bottom: 8px;
+    color:white;
+    font-weight: 800;
+  }
+  
+  .dashboard-header p {
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    color:antiquewhite;
+  }
+  
+  /* Holds all of the summary cards */
+  .dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  
+  /* Individual summary card */
+  .dashboard-card {
+    padding: 25px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .dashboard-card h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  .dashboard-card p {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  
+  .dashboard-card span {
+    font-size: 14px;
+  }
+  
+  /* Recent activity section */
+  .recent-activity {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .recent-activity h2 {
+    margin-bottom: 15px;
+  }
+
+.logout-button {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.logout-button:hover {
+    background-color: #b91c1c;
+}
+
+.logout-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.logout-error {
+    color: #dc2626;
+    font-weight: 600;
+}
