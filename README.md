@@ -1,4 +1,5 @@
-# Orlando Lend IT – Web Application (iOS and Android versions are self contained on separate branches)
+# Orlando Lend IT – Web Application 
+(iOS and Android versions are self contained on separate branches)
 
 ## Requirements
 
